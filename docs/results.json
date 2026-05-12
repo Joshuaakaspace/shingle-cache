@@ -1,0 +1,18 @@
+{
+  "n_queries": 1500,
+  "paraphrase_prob": 0.85,
+  "threshold": 0.15,
+  "exact_match": {
+    "hits": 489,
+    "hit_rate": 0.326,
+    "correct_hits": 489,
+    "wrong_hits": 0
+  },
+  "shingle_cache": {
+    "hits": 1455,
+    "hit_rate": 0.97,
+    "correct_hits": 1453,
+    "wrong_hits": 2
+  },
+  "chart_path": "docs/before_after.png"
+}
